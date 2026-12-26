@@ -123,6 +123,9 @@ def main():
 <meta property="og:url" content="{SITE}">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{NAME}｜政策轉譯為補助、標案與商業模式商機">
+<meta name="twitter:description" content="{E(desc)}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7374EDFKBH"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-7374EDFKBH');</script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
