@@ -311,7 +311,6 @@ footer p{{margin:4px 0}}
       <a href="https://moneyflow.tw/">政府金流網</a>
       <a href="https://news.subsidyking.tw/">台灣政府補助新聞網</a>
       <a href="https://www.grantking.tw/">獎補助資訊網</a>
-      <a href="https://home.subsidyking.tw/">總覽 home.subsidyking.tw</a>
     </div>
   </div>
 </section>
@@ -391,8 +390,7 @@ footer p{{margin:4px 0}}
         for s in c["sources"]:
             lines.append(f"  - 來源：[{s['label']}]({s['url']})")
     lines += ["", "## 姊妹站", "", "- [補助王](https://www.subsidyking.tw/)", "- [標案王](https://www.bidking.tw/)",
-              "- [政府金流網](https://moneyflow.tw/)", "- [台灣政府補助新聞網](https://news.subsidyking.tw/)",
-              "- [總覽 home.subsidyking.tw](https://home.subsidyking.tw/)", ""]
+              "- [政府金流網](https://moneyflow.tw/)", "- [台灣政府補助新聞網](https://news.subsidyking.tw/)", ""]
     (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     print(f"built {n_total} cases; open={n_open} plan={n_plan} base={n_base} counties={len(covered)} {covered}")
 
